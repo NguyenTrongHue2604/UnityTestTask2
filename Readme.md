@@ -1,0 +1,1 @@
+Hiện tại ở bài này, em đã hoàn thành task 1, task 2 đầy đủ cả về phần GamePlay và Requirement
